@@ -115,6 +115,15 @@
 
 <br>
 
+### 카드 **삭제**
+> **URL:** ```/api/cards/:no```  
+**METHOD:** ```DELETE```
+
+* Response
+   * **Status:** ```204 No Content```
+
+<br>
+
 ## 에러 응답
 ### 404
 > (1) 존재하지 않는 URL에 접근했을 때  
