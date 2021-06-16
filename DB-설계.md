@@ -3,20 +3,20 @@
 * RDBMS: ```MySQL```
 * DB_NAME: ```trello```
 * DB_TABLE_NAMES:
-   1. <a href="#1.-lists">lists</a>
-   2. <a href="#2.-cards">cards</a>
+   1. <a href="#lists">lists</a>
+   2. <a href="#cards">cards</a>
 
 <br>
 
 ## Table
-#### 1. lists
+#### lists
 
 | No | 논리명 | 물리명 | 자료형 | Key | Null | Default | 비고 |
 |--|--|--|--|--|--|--|--|
 | 1 | no | 일련번호 | INT | PK | NOT NULL | | AUTO_INCREMENT |
 | 2 | title | 제목 | VARCHAR(50) | | NOT NULL | "EMPTY" | |
 
-#### 2. cards
+#### cards
 
 | No | 논리명 | 물리명 | 자료형 | Key | Null | Default | 비고 |
 |--|--|--|--|--|--|--|--|
