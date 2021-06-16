@@ -1,0 +1,30 @@
+## DB 설계
+
+* RDBMS: ```MySQL```
+* DB_NAME: ```trello```
+* DB_TABLE_NAMES:
+   1. ```lists```
+   2. ```cards```
+
+<br>
+
+## Table
+1. **lists**  
+
+| No | 논리명 | 물리명 | 자료형 | Key | Null | Default | 비고 |
+|--|--|--|--|--|--|--|--|
+| 1 | no | 일련번호 | INT | PK | NOT NULL | | AUTO_INCREMENT |
+| 2 | title | 제목 | VARCHAR(50) | | NOT NULL | "EMPTY" | |
+
+2. **cards**  
+
+| No | 논리명 | 물리명 | 자료형 | Key | Null | Default | 비고 |
+|--|--|--|--|--|--|--|--|
+| 1 | no | 일련번호 | INT | PK | NOT NULL | | AUTO_INCREMENT |
+| 2 | list_no | 리스트 일련번호 | INT | FK | NOT NULL | | 리스트 테이블의 PK |
+| 3 | content | 내용 | TEXT | | | | |
+
+<br>
+
+## ERD
+> 조만간 추가될 예정입니다..
