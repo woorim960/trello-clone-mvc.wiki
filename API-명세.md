@@ -67,8 +67,7 @@
    * **Content-Type:** ```application/json```
 ```js
 {
-   result: "success",
-   msg: "리스트가 성공적으로 추가되었습니다."
+   result: "success"
 }
 ```
 
@@ -132,7 +131,7 @@
    * **Content-Type:** ```application/json```
 ```js
 {
-   result: "error on client side"
+   result: "error"
    msg: "존재하지 않는 리소스입니다."
 }
 ```
