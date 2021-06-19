@@ -82,6 +82,7 @@
    * **Content-Type:** ```application/json```
 ```js
 {
+   listNo: 1,
    content: "1일 1커밋"
 }
 ```
