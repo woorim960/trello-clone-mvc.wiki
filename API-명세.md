@@ -67,7 +67,8 @@
    * **Content-Type:** ```application/json```
 ```js
 {
-   result: "success"
+   result: "success",
+   no: 1
 }
 ```
 
