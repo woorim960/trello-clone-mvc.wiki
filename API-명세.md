@@ -128,7 +128,7 @@
 ```js
 {
    nos: [1, 3], // 서로 position이 바뀐다.
-   listNo: 2 // Drag된 노드의 리스트 ID
+   listNo: 2, // Drag된 노드의 리스트 ID
    content: "1일 1회화"
 }
 ```
