@@ -128,6 +128,7 @@
 ```js
 {
    nos: [1, 3], // 서로 position이 바뀐다.
+   positions: [5, 2], // nos의 노드 ID 순서와 동일해야 한다. -> ex) 1:5, 3:2 가 서로 짝을 이뤄야 함.
    listNo: 2, // Drag된 노드의 리스트 ID
    content: "1일 1회화"
 }
