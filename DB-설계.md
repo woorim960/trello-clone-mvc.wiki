@@ -23,7 +23,7 @@
 | 1 | no | 일련번호 | INT | PK | NOT NULL | | AUTO_INCREMENT |
 | 2 | list_no | 리스트 일련번호 | INT | FK | NOT NULL | | 리스트 테이블의 PK |
 | 3 | content | 내용 | TEXT | | | | |
-| 4 | position | 위치 | TINYINT(1) | | NOT NULL | 0 | |
+| 4 | position | 위치 | TINYINT(1) | | NOT NULL | 1 | |
 
 <br>
 
