@@ -5,8 +5,8 @@
    * <a href="#리스트-추가">추가</a>
 * <a href="#-카드">카드</a>
    * <a href="#카드-추가">추가</a>
-   * <a href="#카드-1개-수정">1개 수정</a>
-   * <a href="#카드-2개-수정">2개 수정</a>
+   * <a href="#카드-수정">수정</a>
+   * <a href="#카드-위치-수정">위치(position) 수정</a>
    * <a href="#카드-삭제">삭제</a>
 * <a href="#-에러-응답">에러 응답</a>
    * <a href="#404">404</a>
@@ -100,7 +100,7 @@
 
 <br>
 
-### 카드 1개 **수정**
+### 카드 **수정**
 > **URL:** ```/api/cards/:no```  
 **METHOD:** ```PUT```
 
@@ -118,19 +118,18 @@
 
 <br>
 
-### 카드 2개 **수정**
+### 카드 위치 **수정**
 두 개의 카드 중 Drag된 노드의 **position**이 더 큰 경우에만 해당 API를 이용하도록 구현해야 한다.
-> **URL:** ```/api/cards```  
-**METHOD:** ```PUT```
+> **URL:** ```/api/cards/:draggedNo```  
+**METHOD:** ```PATCH```
 
 * Request
    * **Content-Type:** ```application/json```
 ```js
 {
-   nos: [1, 3], // 서로 position이 바뀐다.
-   positions: [5, 2], // nos의 노드 ID 순서와 동일해야 한다. -> ex) 1:5, 3:2 가 서로 짝을 이뤄야 함.
+   changedNo: 3, // params의 draggedNo와 position이 바뀐다.
+   positions: [5, 1], // [draggedNo, changedNo] 순서와 동일해야 한다.
    listNo: 2, // Drag된 노드의 리스트 ID
-   content: "1일 1회화"
 }
 ```
 
