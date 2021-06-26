@@ -23,10 +23,13 @@
 | 1 | no | 일련번호 | INT | PK | NOT NULL | | AUTO_INCREMENT |
 | 2 | list_no | 리스트 일련번호 | INT | FK | NOT NULL | | 리스트 테이블의 PK |
 | 3 | content | 내용 | TEXT | | | | |
+| 4 | position | 위치 | TINYINT(1) | | NOT NULL | 1 | |
 
 <br>
 
 ## ERD
 > 조만간 추가될 예정입니다..
+
+![ERD](https://user-images.githubusercontent.com/56839474/123523006-fe820000-d6fb-11eb-8ecd-bb9a2ed4de31.png)
 
 <br>
