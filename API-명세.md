@@ -6,6 +6,8 @@
 * <a href="#-카드">카드</a>
    * <a href="#카드-추가">추가</a>
    * <a href="#카드-수정">수정</a>
+   * <a href="#카드-포지션-한개-수정">포지션 한개 수정</a>
+   * <a href="#카드-포지션-전체-수정">포지션 전체 수정</a>
    * <a href="#카드-삭제">삭제</a>
 * <a href="#-에러-응답">에러 응답</a>
    * <a href="#404">404</a>
@@ -28,20 +30,24 @@
       title: "ToDo",
       cards: [{
          no: 1,
-         content: "1일 1커밋"
+         content: "1일 1커밋",
+         position: 1, // 카드 위치 순서
       }, {
          no: 3,
-         content: "문서 정리"
+         content: "문서 정리",
+         position: 2,
       }]
    }, {
       no: 21,
       title: "InProgress",
       cards: [{
          no: 2,
-         content: "1일 1회화"
+         content: "1일 1회화",
+         position: 3,
       }, {
          no: 3,
-         content: "API 명세 정리"
+         content: "API 명세 정리",
+         position: 4,
       }]
    }]
 }
@@ -68,7 +74,7 @@
 ```js
 {
    result: "success",
-   no: 1
+   no: 1 // insertId (생성된 아이디)
 }
 ```
 
@@ -93,7 +99,9 @@
    * **Content-Type:** ```application/json```
 ```js
 {
-   result: "success"
+   result: "success",
+   no: 1, // insertId (생성된 아이디)
+   position: 3, // 카드 위치 순서
 }
 ```
 
@@ -109,6 +117,42 @@
 {
    listNo: 1,
    content: "1일 1회화"
+}
+```
+
+* Response
+   * **Status:** ```204 No Content```
+
+<br>
+
+### 카드 포지션 한개 **수정**
+* position을 가장 큰 값으로 바꿔주는 API -> 따라서 조회시 최하단에 출력되게 된다.
+> **URL:** ```/api/cards/:no/position```  
+**METHOD:** ```PATCH```
+
+* Request
+   * **Content-Type:** ```application/json```
+```js
+{
+   listNo: 1
+}
+```
+
+* Response
+   * **Status:** ```204 No Content```
+
+<br>
+
+### 카드 포지션 전체 **수정**
+* dragNo의 position을 dropNo의 position으로 바꿔준 뒤, 하위 카드들의 모든 position을 1씩 더하는 API -> 따라서 Drag된 카드가 Drop된 위치에 맞게 저장된다.
+> **URL:** ```/api/cards/:dragNo/:dropNo/position```  
+**METHOD:** ```PATCH```
+
+* Request
+   * **Content-Type:** ```application/json```
+```js
+{
+   listNo: 1
 }
 ```
 
