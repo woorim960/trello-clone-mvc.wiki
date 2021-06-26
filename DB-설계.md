@@ -28,7 +28,6 @@
 <br>
 
 ## ERD
-> 조만간 추가될 예정입니다..
 
 ![ERD](https://user-images.githubusercontent.com/56839474/123523006-fe820000-d6fb-11eb-8ecd-bb9a2ed4de31.png)
 
