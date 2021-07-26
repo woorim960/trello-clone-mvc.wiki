@@ -1,7 +1,7 @@
 # API 명세
 * <a href="#-Start">시작</a>
 
-* <a href="#-End">끝</a>
+* <a href="#-end">끝</a>
 
 # 🦋 Start
 시작
